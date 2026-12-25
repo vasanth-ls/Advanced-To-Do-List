@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* eippo normal eithu kudhuka ma eirutha actually total width na ma set pann 750px and maring paddin gla add apnnirupo eipppo 800 px varikuam responsive agura mistake aguam antha width kulla nama set pannanuam athuku tha entha conditon */
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    padding: 30px 15px;
+    background-color: #f4f4f4;
+    
+    /* pending one line */
+}
+.container{
+    width: 100%;
+    padding: 30px;
+    background-color:  white;
+    border: 1px white solid;
+    border-radius: 30px;
+    width: 750px;
+    /* eippo full container center la varanuam na enna pannuam na total display width msi ku 1366px and nama set panna width 750px 1366-750=512 px width divide /2 256 px and 256px and left and right separate athukuethapuala center la varikuam maring auto pota  */
+
+    margin: auto;
+
+}
+h1{
+    text-align: center;
+    color: #345b91;
+    margin-bottom: 30px;
+}
+.stats{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+.input-section{
+    display: flex;
+    gap: 10px;
+    /* eithu pura responsive kakaga */
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+
+
+}
+input{
+    /* flex 1  na antha contianer la button vera eiruku athu thaniya oru 200px eipp pading maring 30px 200+30=230 px  eippo 750px-230px= oru value varuam athu set pannikuam input  */
+
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+   
+
+}
+button{
+    background-color: #087cac;
+
+}
+#tasklist{
+    margin-top: 20px;
+    padding: 0;
+}
+#tasklist li{
+    /* actually anga bullet point vanthucnu atha remove pnnirukom */
+
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    border: 1px #ddd solid;
+    background-color: white;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    padding: 15px;
+    align-items: center;
+}
+.actions-button {
+    display: flex;
+    gap: 8px;
+}
+
+.actions-button button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.completed-btn {
+    background-color: green;
+    color: white;
+}
+
+.edit-btn {
+    background-color: orange;
+    color: white;
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+}
+.task-text{
+    
+    font-weight: bold;
+}
+.completed{
+    text-decoration: line-through;
+    color: gray;
+    background-color: #d9ffd9;
+}
+.dark-mode{
+    background-color: #1e1e1e;
+    
+}
+
+
